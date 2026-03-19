@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Jonathan Phan
 
 **Data Science · Machine Learning · Analytics**
